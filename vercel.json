@@ -1,8 +1,8 @@
 {
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/home/Home.html"
-    }
-  ]
+"rewrites": [
+{
+"source": "/",
+"destination": "/Home.html"
+}
+]
 }
