@@ -1,8 +1,0 @@
-Before launch:
-[ ] Replace inquiries@americansolars.example with your real business email.
-[ ] Replace Corporate Office Placeholder, USA with your real business address/location.
-[ ] Add your real WhatsApp number and activate the WhatsApp button.
-[ ] Connect the inquiry form to a real form backend or email service.
-[ ] Connect the newsletter form to a real mailing-list service, or remove it.
-[ ] Verify product wattages, efficiencies, dimensions, warranties and certifications using official datasheets.
-[ ] Confirm you have rights to use every product photo and brand graphic.
